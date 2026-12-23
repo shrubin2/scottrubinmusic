@@ -50,7 +50,30 @@
       pointer-events: none;
       background:
         linear-gradient(to top, rgba(10,8,6,0.85) 0%, rgba(10,8,6,0.45) 40%, rgba(10,8,6,0) 75%),
-        linear-gradient(to right, rgba(10,8,6,0.55) 0%, rgba(10,8,6,0) 60%);
+        linear-gradient(to right, rgba(10,8,6,0.55) 0%, rgba(10,8,6,0) 60%),
+        radial-gradient(ellipse 480px 210px at top right, rgba(10,8,6,0.45) 0%, rgba(10,8,6,0) 100%);
+    }
+
+    /* Video credits, top-right (hidden on mobile) */
+    .hero-credits {
+      position: absolute;
+      top: 1.25rem;
+      right: 1.5rem;
+      z-index: 1;
+      max-width: 380px;
+      margin: 0;
+      font-size: 13px;
+      line-height: 1.55;
+      letter-spacing: 0.02em;
+      text-align: right;
+      color: rgba(255,255,255,0.85);
+      text-shadow: 0 1px 2px rgba(0,0,0,0.7), 0 0 12px rgba(0,0,0,0.5);
+    }
+    .hero-credits cite {
+      display: block;
+      font-style: italic;
+      font-weight: 600;
+      color: #fff;
     }
 
     /* Small pause/play button, bottom-right of the hero */
@@ -335,6 +358,7 @@
     .teaser-link:hover { color: var(--accent); border-color: var(--accent); }
 
     @media (max-width: 800px) {
+      .hero-credits { display: none; }
       .hero-text { padding: 2.5rem 1.25rem 3rem; }
       .hero-image::after {
         background: linear-gradient(to top, rgba(10,8,6,0.9) 0%, rgba(10,8,6,0.55) 45%, rgba(10,8,6,0.1) 80%);
@@ -370,6 +394,14 @@
         <source src="img/trailer-hero.mp4" type="video/mp4">
       </video>
     </div>
+    <p class="hero-credits">
+      <cite>Digital Hands</cite>
+      for solo masked performer with live audio-visual environment<br>
+      Performed and created by Scott Rubin<br>
+      Mask by Grace Needlman<br>
+      Filmed by Cameron Wise and Pa Chia Thao<br>
+      Milwaukee Sonic Arts Festival, 2026
+    </p>
     <button class="hero-video-toggle" type="button" aria-label="Pause video">
       <svg class="icon-pause" viewBox="0 0 14 14" aria-hidden="true"><rect x="2" y="1" width="3.5" height="12"/><rect x="8.5" y="1" width="3.5" height="12"/></svg>
       <svg class="icon-play" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1l10 6-10 6z"/></svg>
