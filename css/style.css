@@ -448,3 +448,22 @@ footer a:hover { color: var(--accent); }
   .nav-hamburger { display: flex; }
   .nav-overlay { display: block; }
 }
+
+/* =========================================
+   RELATED LINKS (posts and projects)
+   ========================================= */
+.related-links {
+  border-top: 1px solid var(--rule);
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+}
+.related-links h2 {
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 1rem;
+}
+.related-links ul { list-style: none; padding: 0; margin: 0; }
+.related-links li { margin-bottom: 0.5rem; }
